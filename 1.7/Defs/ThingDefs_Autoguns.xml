@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  
+   <!-- ====================== Orlock Autogun  ===================== -->
+   
+    <ThingDef ParentName="GW_HOI_AutogunBase">
+        <defName>GW_HOI_Gun_OrlockAutogun</defName>
+        <label>Orlock autogun</label>
+        <description>A slugthrowing assault rifle used by the gangers of House Orlock, a prominent noble house on the hiveworld Necromunda. \n\nHouse Orlock are often nicknamed the “House of Iron”, as they control the mines that produce Necromunda’s iron, as well as the distilleries of the rare and strong Wild Snake drink. Their gangers are battle-hardened and always up for a scrap with their rivals, especially the spies of House Delaque.</description>
+        <graphicData>
+            <texPath>Misc/Orlock Autogun</texPath>
+        </graphicData>
+        <soundInteract>Interact_Rifle</soundInteract>
+        <recipeMaker>
+            <skillRequirements>
+                <Crafting>4</Crafting>
+            </skillRequirements>
+        </recipeMaker>
+        <statBases>
+            <WorkToMake>8500</WorkToMake>
+            <Mass>3.6</Mass>
+            <AccuracyTouch>0.8</AccuracyTouch>
+            <AccuracyShort>0.6</AccuracyShort>
+            <AccuracyMedium>0.3</AccuracyMedium>
+            <AccuracyLong>0.17</AccuracyLong>
+            <RangedWeapon_Cooldown>1.70</RangedWeapon_Cooldown>
+        </statBases>
+        <costList>
+            <Steel>60</Steel>
+            <ComponentIndustrial>5</ComponentIndustrial>
+        </costList>
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>GW_HOI_Bullet_AutoGun</defaultProjectile>
+                <warmupTime>1.4</warmupTime>
+                <range>24</range>
+                <burstShotCount>5</burstShotCount>
+                <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+                <soundCast>GW_AM_Gun_OrlockAutogun</soundCast>
+                <soundCastTail>GunTail_Medium</soundCastTail>
+                <muzzleFlashScale>9</muzzleFlashScale>
+            </li>
+        </verbs>
+        <weaponClasses>
+            <li>ShortShots</li>
+            <li>RangedHeavy</li>
+        </weaponClasses>
+        <tools>
+            <li>
+                <label>stock</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+            </li>
+            <li>
+                <label>barrel</label>
+                <capacities>
+                    <li>Blunt</li>
+                    <li>Poke</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+            </li>
+        </tools>
+    </ThingDef>
+  
+  <!-- ====================== Zarona MKII  ===================== -->
+    <ThingDef ParentName="BaseBullet">
+      <defName>GW_Bullet_HeavyStubber</defName>
+      <label>heavy stubber round</label>
+      <graphicData>
+              <texPath>Things/Projectile/Bullet_Big</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1</drawSize>
+      </graphicData>
+      <projectile>
+        <damageDef>Bullet</damageDef>
+        <damageAmountBase>20</damageAmountBase>
+        <stoppingPower>0.5</stoppingPower>
+        <armorPenetrationBase>0.4</armorPenetrationBase>
+        <speed>80</speed>
+      </projectile>
+    </ThingDef>
+
+    <ThingDef ParentName="GW_HOI_AutogunBase">
+        <defName>GW_HOI_Gun_Zarona</defName>
+        <label>Zarona MKII</label>
+        <description>A stub revolver firing solid-slug rounds. Tough and powerful, this gun is well-suited for Imperial frontiersmen. \n\nThese weapons are generally not used in a military capacity. However, they have been seen in the hands of irregular troops under the Inquisition, such as on the planet of Atoma Prime. There, the Inquisition’s “Rejects” fight against a Chaos cult and the traitor Moebian 6th Regiment in the hive city of Tertium.</description>
+        <possessionCount>1</possessionCount>
+        <graphicData>
+            <texPath>Misc/Zarona MKII</texPath>
+        </graphicData>
+        <uiIconScale>1.4</uiIconScale>
+        <soundInteract>Interact_Revolver</soundInteract>
+        <statBases>
+            <WorkToMake>4000</WorkToMake>
+            <Mass>1.4</Mass>
+            <AccuracyTouch>0.70</AccuracyTouch>
+            <AccuracyShort>0.65</AccuracyShort>
+            <AccuracyMedium>0.43</AccuracyMedium>
+            <AccuracyLong>0.25</AccuracyLong>
+            <RangedWeapon_Cooldown>1.2</RangedWeapon_Cooldown>
+        </statBases>
+        <weaponTags>
+            <li>Revolver</li>
+        </weaponTags>
+        <weaponClasses>
+            <li>RangedLight</li>
+        </weaponClasses>
+        <costList>
+            <Steel>40</Steel>
+            <ComponentIndustrial>4</ComponentIndustrial>
+        </costList>
+        <recipeMaker>
+            <skillRequirements>
+                <Crafting>3</Crafting>
+            </skillRequirements>
+            <displayPriority>400</displayPriority>
+        </recipeMaker>
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>GW_Bullet_HeavyStubber</defaultProjectile>
+                <warmupTime>1</warmupTime>
+                <range>25.9</range>
+                <soundCast>GW_AM_Gun_Zarona</soundCast>
+                <soundCastTail>GunTail_Light</soundCastTail>
+                <muzzleFlashScale>9</muzzleFlashScale>
+            </li>
+        </verbs>
+        <tools>
+            <li>
+                <label>grip</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+            </li>
+            <li>
+                <label>barrel</label>
+                <capacities>
+                    <li>Blunt</li>
+                    <li>Poke</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+            </li>
+        </tools>
+    </ThingDef>
+  
+  <!-- ====================== Hiveworld Autopistol  ===================== -->
+  
+    <ThingDef ParentName="GW_HOI_AutogunBase">
+        <defName>GW_HOI_Gun_Hiveworldautopistol</defName>
+        <label>Hiveworld autopistol</label>
+        <description>A semi-automatic pistol firing solid-slug rounds. Compared to the autopistols and machine pistols of the modern rimworlds, these guns fire more rapidly, hit harder, and have a greater range - however, they are unsuited to fighting properly-equipped Imperial troops. \n\nThe Astra Militarum no longer uses autopistols and autoguns, having phased them out in favor of laser weapons. While Auto Weapons are very simple to produce, their need for solid ammunition makes them a far greater burden on logistics than their laser equivalents - a lasgun’s power pack can be recharged easily even in the field.</description>
+        <graphicData>
+            <drawSize>0.8</drawSize>
+            <texPath>Misc/Hiveworld Autopistol</texPath>
+        </graphicData>
+        <uiIconScale>1.4</uiIconScale>
+        <soundInteract>Interact_Autopistol</soundInteract>
+        <weaponClasses>
+            <li>RangedLight</li>
+        </weaponClasses>
+        <weaponTags>
+            <li>ShortShots</li>
+        </weaponTags>
+        <recipeMaker>
+            <skillRequirements>
+                <Crafting>3</Crafting>
+            </skillRequirements>
+            <displayPriority>410</displayPriority>
+        </recipeMaker>
+        <statBases>
+            <WorkToMake>5000</WorkToMake>
+            <Mass>2.5</Mass>
+            <AccuracyTouch>0.80</AccuracyTouch>
+            <AccuracyShort>0.70</AccuracyShort>
+            <AccuracyMedium>0.40</AccuracyMedium>
+            <AccuracyLong>0.30</AccuracyLong>
+            <RangedWeapon_Cooldown>1</RangedWeapon_Cooldown>
+        </statBases>
+        <costList>
+            <Steel>60</Steel>
+            <ComponentIndustrial>4</ComponentIndustrial>
+        </costList>
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>GW_HOI_Bullet_Autopistolgrim</defaultProjectile>
+                <warmupTime>1</warmupTime>
+                <range>18</range>
+                <burstShotCount>5</burstShotCount>
+                <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
+                <soundCast>GW_AM_Gun_Hiveworldautopistol</soundCast>
+                <soundCastTail>GunTail_Light</soundCastTail>
+                <muzzleFlashScale>9</muzzleFlashScale>
+            </li>
+        </verbs>
+        <tools>
+            <li>
+                <label>grip</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+            </li>
+            <li>
+                <label>barrel</label>
+                <capacities>
+                    <li>Blunt</li>
+                    <li>Poke</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+            </li>
+        </tools>
+    </ThingDef>
+  
+  <!-- ====================== Heavy Stubber  ===================== -->
+  
+    <ThingDef ParentName="GW_HOI_AutogunBase">
+        <defName>GW_HOI_Gun_Heavystubber</defName>
+        <label>Heavy stubber</label>
+        <description>A machine gun favored by gangers, insurgents, and lower-tech Planetary Defense Forces. They are better at crowd control than the LMGs of modern rimworlds, as they fire longer and more powerful bursts. \n\nWhile Astra Militarum Guardsmen prefer the harder-hitting Storm Bolter as a crowd-control emplacement and vehicle-mounted weapon, heavy stubbers can sometimes be found filling these roles in times of shortage.</description>
+        <graphicData>
+            <drawSize>1.2</drawSize>
+            <texPath>Misc/Heavy Stubber</texPath>
+        </graphicData>
+        <soundInteract>Interact_Rifle</soundInteract>
+        <weaponClasses>
+            <li>RangedHeavy</li>
+        </weaponClasses>
+        <recipeMaker>
+            <skillRequirements>
+                <Crafting>6</Crafting>
+            </skillRequirements>
+            <displayPriority>445</displayPriority>
+        </recipeMaker>
+        <statBases>
+            <WorkToMake>10000</WorkToMake>
+            <Mass>12</Mass>
+            <AccuracyTouch>0.34</AccuracyTouch>
+            <AccuracyShort>0.48</AccuracyShort>
+            <AccuracyMedium>0.42</AccuracyMedium>
+            <AccuracyLong>0.26</AccuracyLong>
+            <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+        </statBases>
+		<equippedStatOffsets>
+            <MoveSpeed>-0.50</MoveSpeed>
+		</equippedStatOffsets>
+        <costList>
+            <Steel>120</Steel>
+            <ComponentIndustrial>10</ComponentIndustrial>
+        </costList>
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>GW_Bullet_HeavyStubber</defaultProjectile>
+                <warmupTime>2</warmupTime>
+                <range>27.9</range>
+                <ticksBetweenBurstShots>13</ticksBetweenBurstShots>
+                <burstShotCount>12</burstShotCount>
+                <soundCast>GW_AM_Gun_Hiveworldautopistol</soundCast>
+                <soundCastTail>GunTail_Medium</soundCastTail>
+                <muzzleFlashScale>9</muzzleFlashScale>
+            </li>
+        </verbs>
+        <tools>
+            <li>
+                <label>stock</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+            </li>
+            <li>
+                <label>barrel</label>
+                <capacities>
+                    <li>Blunt</li>
+                    <li>Poke</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+            </li>
+        </tools>
+    </ThingDef>
+</Defs>

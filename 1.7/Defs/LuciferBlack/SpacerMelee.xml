@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<ThingDef ParentName="GW_HOI_IndustrialSharpBase">
+		<defName>GW_HOI_ROR_Melee_PowerGlaive</defName>
+		<label>Power glaive</label>
+		<description>A long polearm with a single-edged blade on the end, coated in a disruptive power field. Normally seen only in the hands of ceremonial Lucifer Black guards, this weapon is still horribly effective on any attacker. \n\nA similar weapon is the Star Glaive, used in battle by Eldar Autarchs - commanders of Eldar war hosts.</description>
+		<graphicData>
+			<texPath>LuciferBlack/Weapons/PowerGlaive</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.00</drawSize>
+		</graphicData>
+		<statBases>
+			<WorkToMake>18000</WorkToMake>
+			<Mass>1.0</Mass>
+		</statBases>
+		<!-- <costStuffCount>55</costStuffCount> -->
+        <costList>
+            <Plasteel>70</Plasteel>
+			<ComponentSpacer>2</ComponentSpacer>
+			<HP_Adamantium>20</HP_Adamantium> 
+        </costList>
+        <recipeMaker>
+            <researchPrerequisite>GW_LuciferBlack</researchPrerequisite>
+        </recipeMaker>
+		<tools>
+            <li>
+                <label>handle</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>20</power>
+                <cooldownTime>2.5</cooldownTime>
+            </li>
+            <li>
+                <label>edge</label>
+                <capacities>
+                    <li>Cut</li>
+                </capacities>
+                <power>50</power>
+                <cooldownTime>1.5</cooldownTime>
+				<armorPenetration>2</armorPenetration>
+            </li>
+			<li>
+				<label>point</label>
+				<capacities>
+					<li>Stab</li>
+				</capacities>
+				<power>60</power>
+				<cooldownTime>3</cooldownTime>
+				<armorPenetration>2</armorPenetration>
+			</li>
+        </tools>
+		<comps />
+		<equippedAngleOffset>45</equippedAngleOffset>
+		<modExtensions>
+			<li Class="VEF.Things.ThingDefExtension">
+				<weaponDraftedDrawOffsets>
+					<north>
+						<drawOffset>(0.3, 0, 0.36)</drawOffset>
+						<angleOffset>-143</angleOffset>
+					</north>
+					<east>
+						<drawOffset>(0.15, 0, 0.42)</drawOffset>
+						<angleOffset>-122</angleOffset>
+					</east>
+					<south>
+						<drawOffset>(-0.40, 0, 0.47)</drawOffset>
+						<angleOffset>-143</angleOffset>
+					</south>
+					<west>
+						<drawOffset>(-0.15, 0, 0.42)</drawOffset>
+						<angleOffset>122</angleOffset>
+					</west>
+				</weaponDraftedDrawOffsets>
+			</li>
+		</modExtensions>
+	</ThingDef>
+	
+	<!-- Power Saber -->
+	<ThingDef ParentName="GW_HOI_IndustrialSharpBase">
+        <defName>GW_HOI_ROR_Melee_PowerSaber</defName>
+        <label>Power sabre</label>
+        <description>A well-designed power sword with a knuckle guard. The close-combat weapon of choice of the Lucifer Blacks, these weapons cut more viciously and penetrate armor even better than standard-issue Astra Militarum power swords. \n\nThe Lucifer Blacks tend to see a different kind of action to regular Imperial Guardsmen - not that of the assaulting army, but the assassin in the crowd or sneaking around. Almost like the mortal version of Custodians, they must keep a watchful eye, lest a dagger slip between their principal’s ribs.</description>
+        <graphicData>
+            <texPath>LuciferBlack/Weapons/PowerSaber</texPath>
+        </graphicData>
+        <statBases>
+            <WorkToMake>18000</WorkToMake>
+            <Mass>1.0</Mass>
+        </statBases>
+		<equippedAngleOffset>-75</equippedAngleOffset>
+		<equippedStatOffsets>
+			<MoveSpeed>0.20</MoveSpeed>
+		</equippedStatOffsets>
+        <!-- <costStuffCount>55</costStuffCount> -->
+        <costList>
+            <Plasteel>70</Plasteel>
+			<ComponentSpacer>2</ComponentSpacer>
+			<HP_Adamantium>20</HP_Adamantium>
+        </costList>
+        <recipeMaker>
+        <researchPrerequisite>GW_LuciferBlack</researchPrerequisite>
+        </recipeMaker>
+        <tools>
+            <li>
+                <label>handle</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>20</power>
+                <cooldownTime>2.5</cooldownTime>
+            </li>
+            <li>
+                <label>edge</label>
+				<capacities>
+					<li>Cut</li>
+				</capacities>
+                <power>40</power>
+				<cooldownTime>0.75</cooldownTime>
+				<armorPenetration>2</armorPenetration>
+            </li>
+			<li>
+				<label>point</label>
+				<capacities>
+					<li>Stab</li>
+				</capacities>
+				<power>33</power>
+				<cooldownTime>2</cooldownTime>
+				<armorPenetration>2</armorPenetration>
+			</li>
+        </tools>
+    </ThingDef>
+</Defs>

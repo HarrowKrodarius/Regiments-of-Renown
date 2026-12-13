@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+        <!--Elysian-->
+
+    <ThingDef ParentName="GW_HOI_ArmorBase">
+        <defName>GW_HOI_ROR_Elysian_Armor</defName>
+        <label>Elysian flak armor</label>
+        <description>Flak armor designed for the Elysian Drop Troops. As well as protecting against lasbolts and solid projectiles just as well as standard armor, it can also protect better against blunt impacts, both from the ground and from enemy melee weapons. \n\nElysia is a Civilised World - pleasant in environmental conditions, but surrounded by wilderness space infested with Orks, pirates, and Ork pirates. As such, the Elysians are a strong people, producing excellent Guardsmen.</description>
+        <recipeMaker>
+            <researchPrerequisite>GW_AM_ElysianDropTroopers</researchPrerequisite>
+            <skillRequirements>
+                <Crafting>8</Crafting>
+            </skillRequirements>
+        </recipeMaker>
+        <graphicData>
+            <texPath>Elysian/Apparel/Armor/ElysianArmor_Display</texPath>
+        </graphicData>
+        <statBases>
+            <WorkToMake>12000</WorkToMake>
+            <MaxHitPoints>440</MaxHitPoints>
+            <Mass>3.5</Mass>
+            <ArmorRating_Sharp>0.95</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+            <ArmorRating_Heat>0.5</ArmorRating_Heat>
+            <Insulation_Cold>32</Insulation_Cold>
+			<Insulation_Heat>10</Insulation_Heat>
+            <EquipDelay>3</EquipDelay>
+        </statBases>
+        <equippedStatOffsets>
+            <MoveSpeed>0.5</MoveSpeed>
+			<PainShockThreshold>0.05</PainShockThreshold>
+            <CarryingCapacity>15</CarryingCapacity>
+        </equippedStatOffsets>
+        <costList>
+            <Plasteel>75</Plasteel>
+            <ComponentIndustrial>3</ComponentIndustrial>
+			<HP_Ceramite>15</HP_Ceramite>
+        </costList>
+        <apparel>
+            <wornGraphicPath>Elysian/Apparel/Armor/ElysianArmor</wornGraphicPath>
+            <tags>
+                <li>40kElysian</li>
+                <li>40kElysianArmor</li>
+            </tags>
+        </apparel>
+    </ThingDef>
+</Defs>

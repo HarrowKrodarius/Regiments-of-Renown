@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <!-- ====================== Voss MKI ===================== -->
+
+    <ThingDef ParentName="GW_HOI_LasgunBase">
+        <defName>GW_HOI_ROR_Gun_VossPattern</defName>
+        <label>Voss MKI</label>
+        <description>The standard-issue lasgun of the Armageddon Steel Legion. It fires a burst of lasbolts at the target, with respectable range and firepower. \n\nEven outside of their tanks and armored vehicles, Armageddon’s Guardsmen are no slouches in infantry fighting. As the Orks of WAAAGH! Ghazghkull warred for control of the planet, the opening of the Great Rift turned the battle into a three-way contest as orks, daemons, and the Imperium clashed.</description>
+        <graphicData>
+            <texPath>SteelLegion/Weapons/Voss MKI</texPath>
+        </graphicData>
+        <statBases>
+            <WorkToMake>8000</WorkToMake>
+            <Mass>3.1</Mass>
+            <AccuracyTouch>0.65</AccuracyTouch>
+            <AccuracyShort>0.70</AccuracyShort>
+            <AccuracyMedium>0.60</AccuracyMedium>
+            <AccuracyLong>0.50</AccuracyLong>
+            <RangedWeapon_Cooldown>1.00</RangedWeapon_Cooldown>
+            <MarketValue>425</MarketValue>
+        </statBases>
+        <costList>
+            <Steel>50</Steel>
+            <ComponentIndustrial>4</ComponentIndustrial>
+        </costList>
+        <weaponClasses>
+            <li>LongShots</li>
+        </weaponClasses>
+        <weaponTags>
+            <li>SpacerGun</li>
+        </weaponTags>
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>GW_HOI_Bullet_Lasgun</defaultProjectile>
+                <warmupTime>1.00</warmupTime>
+                <range>30.0</range>
+                <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+                <burstShotCount>1</burstShotCount>
+                <soundCast>GW_AM_Gun_Kantrael</soundCast>
+                <soundCastTail>GunTail_Heavy</soundCastTail>
+                <muzzleFlashScale>12</muzzleFlashScale>
+            </li>
+        </verbs>
+		<recipeMaker>
+            <researchPrerequisite>GW_AM_SteelLegion</researchPrerequisite>
+		</recipeMaker>
+        <tools>
+            <li>
+                <label>stock</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetration>0.13</armorPenetration>
+            </li>
+            <li>
+                <label>barrel</label>
+                <capacities>
+                    <li>Blunt</li>
+                    <li>Poke</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetration>0.13</armorPenetration>
+            </li>
+        </tools>
+    </ThingDef>
+
+        <!-- Sanctified Voss MKI -->
+
+    <!--<ThingDef ParentName="GW_HOI_SanctifiedLasgunBase">
+        <defName>GW_HOI_Gun_VossPatternsanctified</defName>
+        <label>Sanctified Voss MKI</label>
+        <description>A Voss MKI lasgun that was sanctified. Even a weak ritual performed by the skeptical can have an effect on a weapon, as the warp-echo of sanctification frightens and weakens them. After all, the user believed in the ritual enough to try doing it. \n\nChaos cults are one of the greatest threats to Imperial stability. Such worship is heresy of the highest order, punishable by painful, gory death. The cults typically focus on increasing their power or summoning daemons and Chaos Space Marines, but the most ambitious of the cultists intend on becoming Chaos Champions… and ascending to daemonhood as Daemon Princes.</description>
+        <graphicData>
+            <texPath>SteelLegion/Weapons/Sanctified Voss MKI</texPath>
+        </graphicData>
+        <statBases>
+            <Mass>3.2</Mass>
+            <AccuracyTouch>0.70</AccuracyTouch>
+            <AccuracyShort>0.75</AccuracyShort>
+            <AccuracyMedium>0.70</AccuracyMedium>
+            <AccuracyLong>0.60</AccuracyLong>
+            <RangedWeapon_Cooldown>1.00</RangedWeapon_Cooldown>
+        </statBases>
+		<equippedStatOffsets>
+			<Beauty>5</Beauty> 
+        </equippedStatOffsets>
+		<costList>
+            <Steel>120</Steel>
+            <ComponentIndustrial>8</ComponentIndustrial>
+        </costList>
+        <weaponClasses>
+            <li>LongShots</li>
+        </weaponClasses>
+        <weaponTags>
+            <li>SpacerGun</li>
+        </weaponTags>
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>GW_HOI_Bullet_Lasgun</defaultProjectile>
+                <warmupTime>0.9</warmupTime>
+                <range>32.0</range>
+                <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+                <burstShotCount>1</burstShotCount>
+                <soundCast>GW_AM_Gun_VossPattern</soundCast>
+                <soundCastTail>GunTail_Heavy</soundCastTail>
+                <muzzleFlashScale>12</muzzleFlashScale>
+            </li>
+        </verbs>
+        <tools>
+            <li>
+                <label>stock</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetration>0.13</armorPenetration>
+            </li>
+            <li>
+                <label>barrel</label>
+                <capacities>
+                    <li>Blunt</li>
+                    <li>Poke</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetration>0.13</armorPenetration>
+            </li>
+        </tools>
+    </ThingDef> -->
+</Defs>

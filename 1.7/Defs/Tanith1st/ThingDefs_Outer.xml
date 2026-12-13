@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<!-- Tanith 1st -->
+	
+	<ThingDef ParentName="GW_HOI_OuterBase">
+        <defName>GW_HOI_ROR_Tanith1stCloak</defName>
+        <label>Tanith cloak</label>
+        <description>A cloth cloak worn by Guardsmen of the Tanith First and Only. As well as helping the soldiers stay warm, it also breaks up their silhouettes, making them harder to detect. \n\nUnusually, their commanding officer is also a Commissar - the Colonel-Commissar Ibram Gaunt. He is a warrior almost without equal in the Astra Militarum, and his trust in his men is absolute, just as his men’s trust is of him.</description>
+        <recipeMaker>
+            <researchPrerequisite>GW_Tanith1st</researchPrerequisite>
+        </recipeMaker>
+        <graphicData>
+            <texPath>Tanith1st/Apparel/Cloak/Cloak_Male_south</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <costStuffCount>30</costStuffCount>
+        <stuffCategories>
+            <li>Fabric</li>
+            <li>Leathery</li>
+        </stuffCategories>
+        <thingCategories>
+            <li>ApparelMisc</li>
+        </thingCategories>
+        <statBases>
+            <MaxHitPoints>190</MaxHitPoints>
+            <WorkToMake>10000</WorkToMake>
+            <Mass>1</Mass>
+            <StuffEffectMultiplierArmor>1</StuffEffectMultiplierArmor>
+            <StuffEffectMultiplierInsulation_Cold>0.2</StuffEffectMultiplierInsulation_Cold>
+            <StuffEffectMultiplierInsulation_Heat>0.3</StuffEffectMultiplierInsulation_Heat>
+            <EquipDelay>3</EquipDelay>
+        </statBases>
+        <equippedStatOffsets>
+            <SocialImpact>0.1</SocialImpact>
+        </equippedStatOffsets>
+        <apparel>
+            <wornGraphicPath>Tanith1st/Apparel/Cloak/Cloak</wornGraphicPath>
+            <tags>
+                <li>40kTanith</li>
+                <li>40kTanithOuter</li>
+            </tags>
+			<bodyPartGroups>
+                <li>Torso</li>
+                <li>Neck</li>
+                <li>Shoulders</li>
+                <li>Arms</li>
+                <li>Legs</li>
+            </bodyPartGroups>
+        </apparel>
+        <tradeTags>
+            <li>HPOuter</li>
+        </tradeTags>
+		<comps />
+    </ThingDef>	
+	
+	<ThingDef ParentName="GW_HOI_OuterBase">
+        <defName>GW_HOI_ROR_Tanith1stGhili</defName>
+        <label>Tanith ghillie suit</label>
+        <description>A ghillie suit, constructed from regional foliage and worn by snipers of the Tanith First and Only. Camouflage is vital for remaining undetected, allowing the sniper to wait for the perfect shot. \n\nOn the founding day of three Imperial Guard regiments of Tanith, a Chaos splinter fleet attacked, razing the entire planet and its people into ash. Only about 3,500 Guardsmen escaped the horror of that day, who were refounded as a single regiment - the Tanith First and Only.</description>
+        <recipeMaker>
+            <researchPrerequisite>GW_Tanith1st</researchPrerequisite>
+        </recipeMaker>
+        <graphicData>
+            <texPath>Tanith1st/Apparel/Ghillie/Ghili_Male_south</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <costStuffCount>55</costStuffCount>
+        <stuffCategories>
+            <li>Fabric</li>
+            <li>Leathery</li>
+        </stuffCategories>
+        <thingCategories>
+            <li>ApparelMisc</li>
+        </thingCategories>
+        <statBases>
+            <MaxHitPoints>150</MaxHitPoints>
+            <WorkToMake>8000</WorkToMake>
+			<MarketValue>110</MarketValue>
+            <Mass>1.3</Mass>
+            <StuffEffectMultiplierArmor>0.1</StuffEffectMultiplierArmor>
+            <StuffEffectMultiplierInsulation_Cold>0.9</StuffEffectMultiplierInsulation_Cold>
+            <StuffEffectMultiplierInsulation_Heat>0.6</StuffEffectMultiplierInsulation_Heat>
+            <EquipDelay>3</EquipDelay>
+        </statBases>
+        <equippedStatOffsets>
+			<HuntingStealth>1</HuntingStealth>
+            <AimingDelayFactor>-.3</AimingDelayFactor>
+        </equippedStatOffsets>
+        <apparel>
+            <wornGraphicPath>Tanith1st/Apparel/Ghillie/Ghili</wornGraphicPath>
+			<layers>
+                <!-- <li>Middle</li> -->
+            </layers>
+            <tags>
+                <li>40kTanith</li>
+                <li>40kTanithOuter</li>
+            </tags>
+        </apparel>
+        <tradeTags>
+            <li>HPOuter</li>
+        </tradeTags>
+		<comps />
+    </ThingDef>
+</Defs>

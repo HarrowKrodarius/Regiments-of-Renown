@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>  
+            <!-- Catachan Armor  -->
+
+    <ThingDef ParentName="GW_HOI_ArmorBase">
+        <defName>GW_HOI_ROR_CatachanArmor</defName>
+        <label>Catachan armor</label>
+        <description>A vest of Flak Armor, in Catachan fashion. The Jungle Fighters wear a lightweight version of Flak Armor, believing in speed and concealment over cumbersome protection. \n\nThe Catachan Jungle Fighters are notoriously free-spirited and insular, and only respect those who prove themselves worthy of it. This extends to officers and other leaders, with many Guardsmen choosing to follow the direction of veteran NCOs over inexperienced officers.</description>
+        <techLevel>Industrial</techLevel>
+        <recipeMaker>
+            <researchPrerequisite>GW_AM_Catachan</researchPrerequisite>
+            <skillRequirements>
+                <Crafting>8</Crafting>
+            </skillRequirements>
+        </recipeMaker>
+        <graphicData>
+            <texPath>Catachan/Apparel/CatachanMid/CatachanMiddle_Male_south</texPath>
+            <drawSize>1.5</drawSize>
+        </graphicData>
+        <statBases>
+            <WorkToMake>9500</WorkToMake>
+            <MaxHitPoints>800</MaxHitPoints>
+			<MarketValue>700</MarketValue>
+            <Mass>4</Mass>
+            <ArmorRating_Sharp>0.85</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+            <ArmorRating_Heat>0.50</ArmorRating_Heat>
+			<Insulation_Cold>10</Insulation_Cold>
+			<Insulation_Heat>25</Insulation_Heat>
+            <EquipDelay>3</EquipDelay>
+        </statBases>
+        <equippedStatOffsets>
+            <MoveSpeed>0.5</MoveSpeed>
+			<MeleeHitChance>1</MeleeHitChance>
+			<PainShockThreshold>0.1</PainShockThreshold>
+        </equippedStatOffsets>
+		<costList>
+            <Steel>55</Steel>
+			<ComponentIndustrial>1</ComponentIndustrial>
+			<HP_Ceramite>20</HP_Ceramite>
+        </costList>		
+        <apparel>
+            <wornGraphicPath>Catachan/Apparel/CatachanMid/CatachanMiddle</wornGraphicPath>
+            <tags>
+                <li>40kCatachan</li>
+                <li>40kCatachanArmor</li>
+            </tags>
+        </apparel>
+    </ThingDef>
+</Defs>

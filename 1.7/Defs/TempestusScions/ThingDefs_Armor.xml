@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+            <!-- Tempestus Scions Carapace Armor  -->
+
+    <ThingDef ParentName="GW_HOI_ArmorBase">
+        <defName>GW_HOI_TempestusScion_CarapaceArmor</defName>
+        <label>Tempestus Scion carapace</label>
+        <description>A full-body suit of Carapace Armor, a type of heavy armor that provides more protection than standard Flak Armor. Suits like this are typically worn only by elite soldiers, such as the Tempestus Scions. \n\nThe Tempestus Scions, or “Storm Troopers”, are the special forces of the Astra Militarum - the best army the Imperium can muster short of the Space Marines and Sisters of Battle. Typical missions involve deep striking and infiltration of enemy territory, surgically eliminating high-ranking officers and sabotaging equipment and infrastructure. \n\nEven the Chaos Space Marines are wary of them, as their Hellguns are powerful enough to pierce weaknesses in Power Armor.</description>
+        <recipeMaker>
+            <researchPrerequisite>GW_AM_TempestusScions</researchPrerequisite>
+            <skillRequirements>
+                <Crafting>9</Crafting>
+            </skillRequirements>
+        </recipeMaker>
+        <graphicData>
+            <texPath>TempestusScions/Apparel/Middle/CarapaceArmor_Male_south</texPath>
+        </graphicData>
+        <statBases>
+            <WorkToMake>30000</WorkToMake>
+            <MaxHitPoints>550</MaxHitPoints>
+			<MarketValue>1700</MarketValue>
+            <Mass>9</Mass>
+            <ArmorRating_Sharp>1.01</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+            <ArmorRating_Heat>0.50</ArmorRating_Heat>
+            <Insulation_Cold>34.0</Insulation_Cold>
+			<Insulation_Heat>10.0</Insulation_Heat>
+            <EquipDelay>6</EquipDelay>
+        </statBases>
+		<equippedStatOffsets>
+            <MoveSpeed>-0.1</MoveSpeed>
+			<PainShockThreshold>0.15</PainShockThreshold>
+        </equippedStatOffsets>
+        <!-- <costStuffCount>90</costStuffCount>		 -->
+        <costList>
+			<Steel>150</Steel>
+			<Plasteel>80</Plasteel>
+			<ComponentIndustrial>3</ComponentIndustrial>
+			<HP_Ceramite>30</HP_Ceramite>
+        </costList>	
+        <apparel>
+			<bodyPartGroups>
+				<li>Arms</li>
+				<li>Legs</li>
+				<li MayRequire="ceteam.combatextended">Hands</li>
+				<li MayRequire="ceteam.combatextended">Feet</li>
+			</bodyPartGroups>
+            <wornGraphicPath>TempestusScions/Apparel/Middle/CarapaceArmor</wornGraphicPath>
+            <tags>
+                <li>EVA</li>
+                <li>40kTempestusScion</li>
+                <li>40kTempestusScionArmor</li>
+            </tags>
+        </apparel>
+	    <modExtensions>
+            <li Class="CombatExtended.PartialArmorExt" MayRequire="ceteam.combatextended">
+                <stats>		  				  
+                    <li>
+                        <ArmorRating_Sharp>0.7</ArmorRating_Sharp>
+                        <parts>
+                            <li>Hand</li>
+                        </parts>
+                    </li>
+                    <li>
+                        <ArmorRating_Blunt>0.7</ArmorRating_Blunt>
+                        <parts>
+                            <li>Hand</li>
+                        </parts>
+                    </li>
+                </stats>
+            </li>
+	    </modExtensions>
+    </ThingDef>  
+</Defs>

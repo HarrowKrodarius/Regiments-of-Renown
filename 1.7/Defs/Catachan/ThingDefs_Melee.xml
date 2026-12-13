@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>	
+	<!-- ===== Catachan Fang =====-->
+	
+	<ThingDef ParentName="GW_HOI_IndustrialSharpBase">
+        <defName>GW_AM_MeleeWeapon_CatachanFang</defName>
+        <label>Catachan fang</label>
+        <description>A unique design of combat knife, created by the Catachan Jungle Fighters of the Astra Militarum. Its 20-inch blade makes it more akin to a machete than any regular knife, and gives it the weight necessary to cut through thick jungle undergrowth - or enemy flesh and bone. \n\nCatachan knives are traditionally forged by their owners, as an important rite-of-passage into adulthood.</description>
+        <graphicData>
+            <texPath>Catachan/Weapons/CatachanKnife</texPath>
+        </graphicData>
+        <statBases>
+            <WorkToMake>2500</WorkToMake>
+            <Mass>1.0</Mass>
+            <MarketValue>200</MarketValue>
+        </statBases>
+		<equippedStatOffsets>
+            <MoveSpeed>0.15</MoveSpeed>
+		</equippedStatOffsets>
+		<costList>
+            <Plasteel>55</Plasteel>
+        </costList>
+        <!-- <costStuffCount>60</costStuffCount> -->
+        <tools>
+            <li>
+                <label>handle</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetration>0.15</armorPenetration>
+            </li>
+            <li>
+                <label>edge</label>
+                <capacities>
+                    <li>Cut</li>
+                </capacities>
+                <power>16</power>
+                <cooldownTime>1.5</cooldownTime>
+				<armorPenetration>0.18</armorPenetration>
+            </li>
+			<li>
+				<label>point</label>
+				<capacities>
+					<li>Stab</li>
+				</capacities>
+				<power>16</power>
+				<cooldownTime>1.1</cooldownTime>
+				<armorPenetration>0.20</armorPenetration>
+			</li>
+        </tools>
+    </ThingDef>
+</Defs>

@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <!-- ====================== MK4 Lascarbine ===================== -->
+
+    <ThingDef ParentName="GW_HOI_LasgunBase">
+        <defName>GW_HOI_ROR_Gun_Lascarbinefour</defName>
+        <label>MK4 lascarbine</label>
+        <description>A shortened lasgun, better suited for combat in denser environments. This particular model of lasgun is popular with the Catachan Jungle Fighters. \n\nJungle worlds can be found across the Imperium, and many are so deadly that they can be considered an enemy in themselves. They often pale in comparison to Catachan, however - some Jungle Fighters deployed to the Ork-infested Equatorial Jungle of Armageddon described their situation as being akin to paid leave.</description>
+        <graphicData>
+            <texPath>Catachan/Weapons/MK4 Lascarbine</texPath>
+        </graphicData>
+        <statBases>
+            <WorkToMake>70000</WorkToMake>
+            <Mass>2.8</Mass>
+            <AccuracyTouch>0.70</AccuracyTouch>
+            <AccuracyShort>0.75</AccuracyShort>
+            <AccuracyMedium>0.55</AccuracyMedium>
+            <AccuracyLong>0.30</AccuracyLong>
+            <RangedWeapon_Cooldown>.85</RangedWeapon_Cooldown>
+            <MarketValue>450</MarketValue>
+        </statBases>
+        <costList>
+            <Steel>20</Steel>
+            <Plasteel>10</Plasteel>
+            <ComponentIndustrial>4</ComponentIndustrial>
+        </costList>
+        <weaponClasses>
+            <li>LongShots</li>
+        </weaponClasses>
+        <equippedStatOffsets>
+            <MoveSpeed>0.1</MoveSpeed>
+        </equippedStatOffsets>
+        <weaponTags>
+            <li>SpacerGun</li>
+            <li>CatachanLasGun</li>
+        </weaponTags>
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>GW_HOI_Bullet_Lasgun</defaultProjectile>
+                <warmupTime>0.6</warmupTime>
+                <range>25.0</range>
+                <ticksBetweenBurstShots>12</ticksBetweenBurstShots>
+                <burstShotCount>2</burstShotCount>
+                <soundCast>GW_AM_Gun_Lascarbinefour</soundCast>
+                <soundCastTail>GunTail_Heavy</soundCastTail>
+                <muzzleFlashScale>12</muzzleFlashScale>
+            </li>
+        </verbs>
+		<recipeMaker>
+            <researchPrerequisite>GW_AM_Catachan</researchPrerequisite>
+		</recipeMaker>
+        <tools>
+             <li>
+                <label>stock</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetration>0.13</armorPenetration>
+            </li>
+            <li>
+                <label>barrel</label>
+                <capacities>
+                    <li>Blunt</li>
+                    <li>Poke</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetration>0.13</armorPenetration>
+            </li>
+        </tools>
+    </ThingDef>
+
+       <!-- Sanctified MK4 Lascarbine -->
+
+    <!--<ThingDef ParentName="GW_HOI_SanctifiedLasgunBase">
+        <defName>GW_HOI_ROR_Gun_Lascarbinefoursanctified</defName>
+        <label>Sanctified MK4 lascarbine</label>
+        <description>A MK4 lascarbine that has been sanctified by its previous owner. Sanctification rituals have been recorded to be effective - as belief affects the Warp, so does it affect the daemons spawned from it. \n\nThe four Gods of Chaos - Khorne, Nurgle, Tzeentch, and Slaanesh - feed on the emotions of sapient beings in realspace. Since they are the gods of war, illness, scheming, and excess respectively, they wield incredible power, some of which is used to spawn daemons. Weilding a holy relic of such great power gives people near by conifdence, increasing their mood</description>
+        <graphicData>
+            <texPath>Catachan/Weapons/Sanctified MK4 Lascarbine</texPath>
+        </graphicData>
+        <statBases>
+            <Mass>3.0</Mass>
+            <AccuracyTouch>0.75</AccuracyTouch>
+            <AccuracyShort>0.80</AccuracyShort>
+            <AccuracyMedium>0.65</AccuracyMedium>
+            <AccuracyLong>0.50</AccuracyLong>
+            <RangedWeapon_Cooldown>0.90</RangedWeapon_Cooldown>
+        </statBases>
+		<equippedStatOffsets>
+			<Beauty>5</Beauty> 
+        </equippedStatOffsets>
+		<costList>
+            <Steel>40</Steel>
+            <Plasteel>15</Plasteel>
+            <GW_ComponentRelic>3</GW_ComponentRelic>
+        </costList>
+        <weaponClasses>
+            <li>LongShots</li>
+        </weaponClasses>
+        <weaponTags>
+            <li>SpacerGun</li>
+        </weaponTags>
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>GW_HOI_Bullet_Lasgun</defaultProjectile>
+                <warmupTime>0.55</warmupTime>
+                <range>27.0</range>
+                <ticksBetweenBurstShots>12</ticksBetweenBurstShots>
+                <burstShotCount>2</burstShotCount>
+                <soundCast>GW_AM_Gun_Lascarbinefour</soundCast>
+                <soundCastTail>GunTail_Heavy</soundCastTail>
+                <muzzleFlashScale>12</muzzleFlashScale>
+            </li>
+        </verbs>
+        <tools>
+            <li>
+                <label>stock</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetration>0.13</armorPenetration>
+            </li>
+            <li>
+                <label>barrel</label>
+                <capacities>
+                    <li>Blunt</li>
+                    <li>Poke</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetration>0.13</armorPenetration>
+            </li>
+        </tools>
+		<comps>
+			-li Class="GrimworldItemLimit.CompProperties_ItemCraftingLimit"> 
+				 <maxNumberCraftable>5</maxNumberCraftable> 
+			 </li> 
+            <li Class="CompProperties_PsychicHarmonizer">
+                <compClass>CompPsychicHarmonizer</compClass>
+                <range>5</range>
+                <offset>0.20</offset>
+            </li>
+        </comps>
+    </ThingDef> -->
+</Defs>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+            <!-- Catachan -->
+
+    <ThingDef ParentName="GW_HOI_OnSkinBase">
+        <defName>GW_HOI_ROR_CatachanFatigues</defName>
+        <label>Catachan fatigues</label>
+	<description>Lightweight and breathable fatigues, suitable for jungle warfare. Almost all Catachan Jungle Fighters cut away the sleeves, but rarely the trouser legs, as they protect against various leeches and other creatures that inhabit the jungle floor. \n\nThe Jungle Fighters feel right at home on the rimworld jungles - quite literally, as their home planet is a jungle-covered Death World. Many consider it to be quite relaxing, as the fauna and flora here are much less punishing than that of Catachan.</description>
+        <recipeMaker>
+            <researchPrerequisite>GW_AM_Catachan</researchPrerequisite>
+        </recipeMaker>
+        <graphicData>
+            <texPath>Catachan/Apparel/CatachanSkin/CatachanSkin_Male_south</texPath>
+        </graphicData>
+        <costStuffCount>90</costStuffCount>
+         <stuffCategories>
+            <li>Fabric</li>
+            <li>Leathery</li>
+        </stuffCategories>
+        <statBases>
+            <MaxHitPoints>200</MaxHitPoints>
+            <WorkToMake>8000</WorkToMake>
+			<MarketValue>140</MarketValue>
+            <Mass>1.5</Mass>
+            <StuffEffectMultiplierArmor>0.2</StuffEffectMultiplierArmor>
+            <StuffEffectMultiplierInsulation_Cold>0.20</StuffEffectMultiplierInsulation_Cold>
+            <StuffEffectMultiplierInsulation_Heat>0.60</StuffEffectMultiplierInsulation_Heat>
+            <EquipDelay>3</EquipDelay>
+        </statBases>
+        <equippedStatOffsets>
+            <MoveSpeed>0.1</MoveSpeed>
+        </equippedStatOffsets>
+        <apparel>
+            <wornGraphicPath>Catachan/Apparel/CatachanSkin/CatachanSkin</wornGraphicPath>
+            <tags>
+                <li>40kCatachan</li>
+                <li>40kCatachanFatigues</li>
+            </tags>
+        </apparel>
+    </ThingDef>
+</Defs>

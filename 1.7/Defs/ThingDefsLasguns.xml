@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <!-- ====================== Locke MKI  ===================== -->
+
+    <ThingDef ParentName="GW_HOI_LasgunBase">
+        <defName>GW_HOI_ROR_Gun_lasLock</defName>
+        <label>Las-Lock</label>
+        <description>A wooden-stocked Imperial laser weapon, akin to a slugthrowing musket, that fires a potent lasbolt. Compared to more modern lasguns such as the Kantrael MG, its rate of fire is severely lacking due to having to reload after every shot, but the potency of its lasbolt somewhat makes up for that shortcoming. \n\nThough weapons of this type once served in the Heresy-era Imperial Army, it is generally found only in the hands of the poorest Planetary Defense Forces or the most desperate insurgents. Even so, weapons of this type have been occasionally sighted in the hands of the Adeptus Arbites and the Imperial Guard, such as the 103rd Regiment of the Vostroyan Firstborn.</description>
+        <graphicData>
+            <texPath>Misc/Laslock</texPath>
+        </graphicData>
+        <statBases>
+            <WorkToMake>12000</WorkToMake>
+            <Mass>4</Mass>
+            <AccuracyTouch>0.35</AccuracyTouch>
+            <AccuracyShort>0.50</AccuracyShort>
+            <AccuracyMedium>0.70</AccuracyMedium>
+            <AccuracyLong>0.70</AccuracyLong>
+            <RangedWeapon_Cooldown>3</RangedWeapon_Cooldown>
+        </statBases>
+        <costList>
+            <Steel>50</Steel>
+            <ComponentIndustrial>3</ComponentIndustrial>
+            <WoodLog>20</WoodLog>
+        </costList>
+        <weaponClasses>
+            <li>LongShots</li>
+        </weaponClasses>
+        <weaponTags>
+            <li>SpacerGun</li>
+        </weaponTags>
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>GW_HOI_Bullet_Lasgun</defaultProjectile>
+                <warmupTime>1.2</warmupTime>
+                <range>36.0</range>
+                <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
+                <burstShotCount>1</burstShotCount>
+                <soundCast>GW_AM_Gun_Kantrael</soundCast>
+                <soundCastTail>GunTail_Heavy</soundCastTail>
+                <muzzleFlashScale>12</muzzleFlashScale>
+            </li>
+        </verbs>
+		<recipeMaker>
+            <researchPrerequisite>GW_AM_VostoyanFirstborn</researchPrerequisite>
+		</recipeMaker>
+        <tools>
+            <li>
+                <label>stock</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetration>0.13</armorPenetration>
+            </li>
+            <li>
+                <label>barrel</label>
+                <capacities>
+                    <li>Blunt</li>
+                    <li>Poke</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetration>0.13</armorPenetration>
+            </li>
+        </tools>
+        <equippedAngleOffset>50</equippedAngleOffset>
+		<modExtensions>
+			<li Class="VEF.Things.ThingDefExtension">
+				<!-- <weaponCarryDrawOffsets> -->
+					<!-- <north> -->
+						<!-- <drawOffset>(-0.15,0,0.0)</drawOffset> -->
+						<!-- <angleOffset>-230</angleOffset> -->
+					<!-- </north> -->
+					<!-- <east> -->
+						<!-- <drawOffset>(-0.15,0,0.0)</drawOffset> -->
+						<!-- <angleOffset>-230</angleOffset> -->
+					<!-- </east> -->
+					<!-- <west> -->
+						<!-- <drawOffset>(0.15,-0.1,0.0)</drawOffset> -->
+						<!-- <angleOffset>760</angleOffset> -->
+					<!-- </west> -->
+					<!-- <south> -->
+						<!-- <drawOffset>(-0.15,0,0.0)</drawOffset> -->
+						<!-- <angleOffset>-230</angleOffset> -->
+					<!-- </south> -->
+				<!-- </weaponCarryDrawOffsets> -->
+				<weaponDraftedDrawOffsets>
+					<north>
+						<drawOffset>(-0.25,0,0.4)</drawOffset>
+						<angleOffset>220</angleOffset>
+					</north>
+					<east>
+						<drawOffset>(-0.25,0,0.4)</drawOffset>
+						<angleOffset>220</angleOffset>
+					</east>
+					<west>
+						<drawOffset>(0.25,-0.1,0.4)</drawOffset>
+						<angleOffset>120</angleOffset>
+					</west>
+					<south>
+						<drawOffset>(-0.25,0,0.4)</drawOffset>
+						<angleOffset>220</angleOffset>
+					</south>
+				</weaponDraftedDrawOffsets>
+			</li>
+		</modExtensions>
+    </ThingDef>
+</Defs>
