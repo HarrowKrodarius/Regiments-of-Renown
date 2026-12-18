@@ -70,7 +70,7 @@
   
   <!-- ====================== Zarona MKII  ===================== -->
     <ThingDef ParentName="BaseBullet">
-      <defName>GW_Bullet_HeavyStubber</defName>
+      <defName>GW_ROR_Bullet_HeavyStubber</defName>
       <label>heavy stubber round</label>
       <graphicData>
               <texPath>Things/Projectile/Bullet_Big</texPath>
@@ -125,7 +125,7 @@
             <li>
                 <verbClass>Verb_Shoot</verbClass>
                 <hasStandardCommand>true</hasStandardCommand>
-                <defaultProjectile>GW_Bullet_HeavyStubber</defaultProjectile>
+                <defaultProjectile>GW_ROR_Bullet_HeavyStubber</defaultProjectile>
                 <warmupTime>1</warmupTime>
                 <range>25.9</range>
                 <soundCast>GW_AM_Gun_Zarona</soundCast>
@@ -266,7 +266,7 @@
             <li>
                 <verbClass>Verb_Shoot</verbClass>
                 <hasStandardCommand>true</hasStandardCommand>
-                <defaultProjectile>GW_Bullet_HeavyStubber</defaultProjectile>
+                <defaultProjectile>GW_ROR_Bullet_HeavyStubber</defaultProjectile>
                 <warmupTime>2</warmupTime>
                 <range>27.9</range>
                 <ticksBetweenBurstShots>13</ticksBetweenBurstShots>
