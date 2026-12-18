@@ -1,43 +1,57 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-  <name>GrimWorld 40,000 - Regiments of Renown</name>
-  <author>HarrowKrodarius, Clashgore, Eridanus, Jerry The Cultist, BlackMarket420, Abomination, Shun The Witch, Sophia Orr</author>
+  <name>GrimWorld 40,000 - Regiments of Renown [Unofficial Continuation]</name>
+  <author>Harrow Krodarius &amp; Original GrimWorld Team</author>
   <packageId>Grimworld.RegimentsOfRenown</packageId>
+  <modVersion>1.0.0</modVersion>
   <modIconPath IgnoreIfNoMatchingField="True">UI/Icons/RegimentsOfRenownModIcon</modIconPath>
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
+  <url>https://github.com/HarrowKrodarius/Regiments-of-Renown</url>
   <modDependencies>
-	  <li>
-				<packageId>Grimworld.Framework</packageId>
-				<displayName>GrimWorld 40,000 - Framework</displayName>
-				<steamWorkshopUrl>https://steamcommunity.com/workshop/filedetails/?id=3119805903</steamWorkshopUrl>
-				<downloadUrl>https://github.com/GrimWorld-40-000/GrimWorld-Framework</downloadUrl>
-			</li>
     <li>
-      <packageId>Grimworld.Core</packageId>
-      <displayName>Grimworld 40,000 - Core Imperialis</displayName>
-      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3018671708</steamWorkshopUrl>
-	  <downloadUrl>https://github.com/GrimWorld-40-000/Core-Imperialis</downloadUrl>
+      <packageId>OskarPotocki.VanillaFactionsExpanded.Core</packageId>
+      <displayName>Vanilla Expanded Framework</displayName>
+      <steamWorkshopUrl>https://steamcommunity.com/workshop/filedetails/?id=2023507013</steamWorkshopUrl>
+      <downloadUrl>https://github.com/Vanilla-Expanded/VanillaExpandedFramework</downloadUrl>
     </li>
     <li>
-		<packageId>Grimworld.AstraMilitarum</packageId>
-		<displayName>Hammer of the Imperium</displayName>
-		<steamWorkshopUrl>steam://url/CommunityFilePage/3015391450</steamWorkshopUrl>
-	</li>
-
+      <packageId>Grimworld.Framework</packageId>
+      <displayName>GrimWorld 40,000 - Framework [Unofficial Continuation]</displayName>
+      <downloadUrl>https://github.com/HarrowKrodarius/GrimWorld-Framework</downloadUrl>
+    </li>
+    <li>
+      <packageId>Grimworld.Core</packageId>
+      <displayName>GrimWorld 40,000 - Core Imperialis [Unofficial Continuation]</displayName>
+      <downloadUrl>https://github.com/HarrowKrodarius/Core-Imperialis</downloadUrl>
+    </li>
+    <li>
+      <packageId>Grimworld.AstraMilitarum</packageId>
+      <displayName>GrimWorld 40,000 - Hammer of the Imperium [Unofficial Continuation]</displayName>
+      <downloadUrl>https://github.com/HarrowKrodarius/Hammer-of-the-Imperium</downloadUrl>
+    </li>
   </modDependencies>
-
   <loadAfter>
     <li>Ludeon.RimWorld</li>
-	<li>vanillaexpanded.achievements</li>
+    <li>OskarPotocki.VanillaFactionsExpanded.Core</li>
+    <li>Grimworld.Framework</li>
+    <li>Grimworld.Core</li>
+    <li>Grimworld.AstraMilitarum</li>
+    <li>vanillaexpanded.achievements</li>
     <li>SmashPhil.VehicleFramework</li>
     <li>ceteam.combatextended</li>
-    <li>CVNGrimworld.Framework</li>
-    <li>Grimworld.AstraMilitarum</li>
   </loadAfter>
-
   <description>
+Unofficial continuation of GrimWorld 40,000 - Regiments of Renown.
+
+Maintained by Harrow Krodarius, based on the work of the Original GrimWorld Team.
+
+This continuation targets RimWorld 1.7 and requires Vanilla Expanded Framework and the maintained GrimWorld Framework, Core Imperialis and Hammer of the Imperium modules.
+
+The original regiment apparel, weapons and artwork are preserved. Compatibility corrections and shared system maintenance are performed as part of the GrimWorld collection restoration.
+
+Original description:
 "For every one of us who falls, ten more will take his place!"\n\nRegiments of Renown adds a wide array of distinct, Imperial regiments from Warhammer 40K. Featuring unique armor sets and equipment for each force, the mod allows for some degree of diversity and flexibility for thematic playstyles. While these items may lack in the diversity that each main entry on the mini-series, it provides a quick and compatible alternative. Some of the regiments present here may be expanded in to full blown releases.\n\nThis mod includes:\n- Apparels\n- Melee and ranged weapons\n\nRegiments of Renown is a mod within the "Regiments of Renown" mini-series, from GrimWorld 40,000.
   </description>
 </ModMetaData>
