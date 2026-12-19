@@ -56,7 +56,7 @@ introduce new gameplay balance changes.
 | Local compilation | Not required |
 | Repository organization | Complete |
 | Technical migration validation | Passed within documented scope |
-| Development integration | Pending |
+| Development integration | Technical validation and local staging integration complete; remote staging publication pending |
 | Workshop release | Pending collection release readiness |
 
 Historical RimWorld 1.6 files remain preserved but are not
