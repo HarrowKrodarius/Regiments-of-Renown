@@ -4,6 +4,9 @@
 
     <ThingDef ParentName="GW_HOI_HelmetBase">
         <defName>GW_HOI_ROR_LuciferBlackSkull</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Headgear</li>
+        </thingCategories>
         <label>Lucifer Black helmet (a)</label>
         <description>A black helmet, modelled after a human skull, worn by Guardsmen of the Lucifer Blacks. It is of sturdy build and can withstand considerable punishment. \n\nThe Lucifer Blacks date back even beyond the Great Crusade, being formed during the Unification Wars.</description>
         <techLevel>Industrial</techLevel>
@@ -50,6 +53,9 @@
 
     <ThingDef ParentName="GW_HOI_HelmetBase">
         <defName>GW_HOI_ROR_LuciferBlackAlt</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Headgear</li>
+        </thingCategories>
         <label>Lucifer Black helmet (b)</label>
         <description>A black helmet, modelled after a human skull, worn by Guardsmen of the Lucifer Blacks. It is of sturdy build and can withstand considerable punishment. \n\nThe Lucifer Blacks date back even beyond the Great Crusade, being formed during the Unification Wars.</description>
         <techLevel>Industrial</techLevel>
@@ -96,6 +102,9 @@
 
     <ThingDef ParentName="GW_HOI_HelmetBase">
         <defName>GW_HOI_ROR_LuciferBlackMask</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Headgear</li>
+        </thingCategories>
         <label>Lucifer Black mask</label>
         <description>A skull-faced mask, typical of the Lucifer Blacks. As well as being greatly intimidating to the enemy, it provides decent protection to the wearer’s face. \n\nDuring the War of the Beast, the Imperial Fists’ Chapter Master, Koorland, announced that he would replace the ineffectual Udin Macht Udo as Lord Commander of the Imperium. Udo responded by ordering the Lucifer Blacks to disarm and capture Koorland and his retinue. Elite as they are, the Lucifer Blacks would have been no match for the Space Marines, and the unit refused to apprehend the heroes who had saved Terra from an Ork invasion.</description>
         <techLevel>Industrial</techLevel>

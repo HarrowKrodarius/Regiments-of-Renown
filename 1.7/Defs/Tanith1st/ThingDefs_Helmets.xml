@@ -4,6 +4,9 @@
 	
     <ThingDef ParentName="GW_HOI_HelmetBase">
         <defName>GW_HOI_ROR_Tanith1stHood</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Headgear</li>
+        </thingCategories>
         <label>Tanith hood</label>
         <description>A simple, green cloth hood of the Tanith First and Only. Vital for breaking up the silhouette of a marksman - to be detected at the wrong time is almost equal to death. \n\nTanith was a beautiful Forest World in the Sabbat Worlds, in the Segmentum Pacificus to the galactic west of Terra. \n\nEmphasis on “was”.</description>
         <techLevel>Industrial</techLevel>

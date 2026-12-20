@@ -4,6 +4,9 @@
 
 	<ThingDef ParentName="GW_HOI_Hat_CapBase">
 		<defName>GW_HOI_ROR_MordianHat</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_AstraMilitarum_Headgear</li>
+		</thingCategories>
 		<label>mordian hat</label>
 		<description>The standard peaked cap of the Mordian Iron Guard. This particular one bears an Imperialis on the front. \n\nIf one word is to describe the Mordian Iron Guard, it is “disciplined”. Whether on the parade ground or the battlefield, they serve with perfect precision. Many enemies have made the error of believing them to be merely ceremonial troops - a fatal error indeed.</description>
 		<graphicData>

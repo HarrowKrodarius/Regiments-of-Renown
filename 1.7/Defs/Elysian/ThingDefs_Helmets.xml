@@ -4,6 +4,9 @@
 
     <ThingDef ParentName="GW_HOI_HelmetBase">
         <defName>GW_HOI_ROR_Elysian_Helmet</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Headgear</li>
+        </thingCategories>
         <label>elysian helmet</label>
         <description>An Elysian Drop Troops helmet. It holds up pretty well against a hard knock. \n\nNone have heard of an Elysian Guardsman who wasn’t a good shot. After all, they know that resupply can be days or weeks away, so to conserve their resources, all of their soldiers must be expert marksmen to be approved for combat duty.</description>
         <techLevel>Industrial</techLevel>
@@ -46,6 +49,9 @@
 
     <ThingDef ParentName="GW_HOI_HelmetBase">
         <defName>GW_HOI_ROR_ElysianHelmetOpen</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Headgear</li>
+        </thingCategories>
         <label>elysian helmet (open)</label>
         <description>An Elysian Drop Troops helmet. It holds up pretty well against a hard knock. \n\nNone have heard of an Elysian Guardsman who wasn’t a good shot. After all, they know that resupply can be days or weeks away, so to conserve their resources, all of their soldiers must be expert marksmen to be approved for combat duty.</description>
         <techLevel>Industrial</techLevel>

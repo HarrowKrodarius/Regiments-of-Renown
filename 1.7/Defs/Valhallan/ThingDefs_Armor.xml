@@ -5,6 +5,9 @@
 
     <ThingDef ParentName="GW_HOI_ArmorBase">
         <defName>GW_HOI_ROR_Valhallan_Armor</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Armour</li>
+        </thingCategories>
         <label>Valhallan flak armor</label>
         <description>Flak armor of the Valhallan Ice Warriors. It protects little against lasbolts, but provides very good insulation against cold environments and can stand up decently against explosions, autogun rounds, and pulse-charged munitions. \n\nThe Ice Warriors hail from Valhalla, a once-lush planet turned into an Ice World by the impact of a massive comet. The impact was so large that the planet itself was knocked out of orbit. As such, the Valhallans are well-suited to winter warfare.</description>
         <recipeMaker>

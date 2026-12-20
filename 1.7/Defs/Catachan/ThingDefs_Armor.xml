@@ -4,6 +4,9 @@
 
     <ThingDef ParentName="GW_HOI_ArmorBase">
         <defName>GW_HOI_ROR_CatachanArmor</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Armour</li>
+        </thingCategories>
         <label>Catachan armor</label>
         <description>A vest of Flak Armor, in Catachan fashion. The Jungle Fighters wear a lightweight version of Flak Armor, believing in speed and concealment over cumbersome protection. \n\nThe Catachan Jungle Fighters are notoriously free-spirited and insular, and only respect those who prove themselves worthy of it. This extends to officers and other leaders, with many Guardsmen choosing to follow the direction of veteran NCOs over inexperienced officers.</description>
         <techLevel>Industrial</techLevel>

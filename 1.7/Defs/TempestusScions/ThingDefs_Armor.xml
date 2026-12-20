@@ -4,6 +4,9 @@
 
     <ThingDef ParentName="GW_HOI_ArmorBase">
         <defName>GW_HOI_TempestusScion_CarapaceArmor</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Armour</li>
+        </thingCategories>
         <label>Tempestus Scion carapace</label>
         <description>A full-body suit of Carapace Armor, a type of heavy armor that provides more protection than standard Flak Armor. Suits like this are typically worn only by elite soldiers, such as the Tempestus Scions. \n\nThe Tempestus Scions, or “Storm Troopers”, are the special forces of the Astra Militarum - the best army the Imperium can muster short of the Space Marines and Sisters of Battle. Typical missions involve deep striking and infiltration of enemy territory, surgically eliminating high-ranking officers and sabotaging equipment and infrastructure. \n\nEven the Chaos Space Marines are wary of them, as their Hellguns are powerful enough to pierce weaknesses in Power Armor.</description>
         <recipeMaker>

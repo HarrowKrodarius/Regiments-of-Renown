@@ -4,6 +4,9 @@
 
 	<ThingDef ParentName="GW_HOI_Hat_CapBase">
 		<defName>GW_HOI_ROR_TempestusScion_Beret</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_AstraMilitarum_Headgear</li>
+		</thingCategories>
 		<label>Tempestus Scion beret</label>
 		<description>A red beret with a golden eagle insignia, a symbol of the Tempestus Scions. \n\nThe Scions are generally kept in orbit, running their own combat exercises to stay on their toes. They are at the disposal of the General commanding the Imperial Guard remnant, with a single squad of them being sufficient to wipe out a tribal village or an outlander town that significantly displeases them. \n\nFor the ultratech-level Shattered Empire, however, greater forces should be employed - or the General could ask the Adeptus Astartes for a favor.</description>
 		<graphicData>
@@ -42,6 +45,9 @@
   
 	<ThingDef ParentName="GW_HOI_Hat_GasMaskBase">
 		<defName>GW_HOI_ROR_TempestusScion_Mask</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_AstraMilitarum_Headgear</li>
+		</thingCategories>
 		<label>Scion Omni mask</label>
 		<description>A high-quality gas mask with ominously-glowing green lenses, worn only by the Tempestus Scions. It protects the user against the most dangerous of enemy chemical and biological attacks, allowing the Scion inside to operate at peak performance. \n\nThe Scions recruit from the Schola Progenia - special training academies for the orphans of dead Imperial officials. This continues even in the stranded fleet, with a Schola Progenium being run on board a voidship, but the Storm Troopers have also been recruiting the very best of the Imperial Guard as well.</description>
 		<graphicData>

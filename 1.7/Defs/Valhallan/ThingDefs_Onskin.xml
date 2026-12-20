@@ -4,6 +4,9 @@
 
     <ThingDef ParentName="GW_HOI_OnSkinBase">
         <defName>GW_HOI_ROR_Valhallan_GreatCoat</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Other</li>
+        </thingCategories>
         <label>Valhallan greatcoat</label>
 	<description>A heavy greatcoat, worn by Imperial Guardsmen of Valhalla. The insulation it provides against the cold is truly remarkable, and allows the user to operate effectively even in the harshest winters. \n\nAs cold-environment specialists, the Valhallans are typically deployed to ice sheets and tundras of the rimworld. Compared to their home planet, the coldest regions of the rimworld are positively toasty.</description>
         <recipeMaker>
@@ -37,6 +40,9 @@
 
     <ThingDef ParentName="GW_HOI_OnSkinBase">
         <defName>GW_HOI_ROR_Valhallan_OfficerGreatCoat</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Other</li>
+        </thingCategories>
         <label>valhallan officer greatcoat</label>
 	<description>A Valhallan greatcoat with a lining of fur on the collar, to symbolize the wearer’s status as an officer. This actually lets a little water in which makes the coat less insulating, but that is little issue to a true Valhallan. \n\nA force of Ice Warriors was once accidentally dispatched to the deep jungle of the rimworld, causing a large number of them to develop serious heatstroke even when they stripped to their bare skin. The officer responsible was demoted to the enlisted ranks… and assigned to the squad that suffered from his mistake.</description>
         <recipeMaker>

@@ -4,6 +4,9 @@
   
 	<ThingDef ParentName="GW_HOI_Hat_GasMaskBase">
 		<defName>GW_AM_SL_GasMask</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_AstraMilitarum_Headgear</li>
+		</thingCategories>
 		<label>Steel Legion gas mask</label>
 		<description>A gas mask perfect for the Armageddon Steel Legion. Filters out exhaust fumes as well as toxic gas. \n\nVehicle specialists without vehicles are a sad thing indeed. Out of all of the regiments, morale is worst in the Steel Legion, who have found themselves shoved into an awkward light infantry role. Were it not for the General's orders, they would likely have dissolved entirely and dispersed into the other regiments.</description>
 		<techLevel>Industrial</techLevel>

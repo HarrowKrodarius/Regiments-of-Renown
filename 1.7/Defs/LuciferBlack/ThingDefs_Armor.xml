@@ -4,6 +4,9 @@
 	
 	 <ThingDef ParentName="GW_HOI_ArmorBase">
         <defName>GW_HOI_ROR_LuciferBlack_Armor</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Armour</li>
+        </thingCategories>
         <label>Lucifer black armor</label>
         <description>A suit of Flak Armor of the Lucifer Blacks, painted in intimidating, dark colors. \n\nAfter the Horus Heresy, the Lucifer Blacks have endured something of a mixed reputation over the millennia. Their numbers have suffered such indignities as being essentially rented out as mercenaries during the War of the Beast and even being dissolved entirely during The Beheading by the corrupt Grand Master of Assassins.</description>
         <recipeMaker>

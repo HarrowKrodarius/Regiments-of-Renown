@@ -4,6 +4,9 @@
 
     <ThingDef ParentName="GW_HOI_OnSkinBase">
         <defName>GW_HOI_ROR_Mordian_Uniform</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Other</li>
+        </thingCategories>
         <label>Mordian uniform</label>
 	<description>A dress uniform of the Mordian Iron Guard, with a golden eagle on the left breast (unfortunately, the Mordianites have been forced to get rid of their golden epaulets by their current circumstances). Unlike most regiments of the Astra Militarum, these uniforms are meant to be worn in battle as well. \n\nThe loss of the epaulets has been a significant blow to the morale of the Iron Guard. To an outsider, it would be a surprise for an aesthetic sacrifice to have such an effect on professional soldiers. However, to the Mordianites, the loss of a critical part of their uniform is a stain upon them - their regimental culture places great emphasis on the dignity of soldier and uniform alike.</description>
         <recipeMaker>
