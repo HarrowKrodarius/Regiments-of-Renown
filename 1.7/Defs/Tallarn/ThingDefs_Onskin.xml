@@ -4,7 +4,7 @@
     <ThingDef ParentName="GW_HOI_OnSkinBase">
 	<defName>GW_HOI_ROR_TDR_DesertFatigues</defName>
 	<thingCategories Inherit="False">
-		<li>GW_Apparel_AstraMilitarum_Other</li>
+		<li>GW_Apparel_AstraMilitarum_Tallarn</li>
 	</thingCategories>
 		<label>Desert fatigues</label>
 	    	<description>Astra Militarum fatigues built for desert warfare, usually worn by the Tallarn Desert Raiders. The khaki colors blend into the desert better than the standard green, and they are made to be breathable to reduce sweating. \n\nTallarn was once a lush agri-world, but during the Horus Heresy, the traitorous Iron Warriors virus-bombed the entire planet into a featureless desert. However, the survivors emerged from underground bunkers and valiantly fought the Iron Warriors until reinforcements arrived to remove them from the planet. \n\nA few decades later, the Tallarn Desert Raiders regiment was formed, and have specialized in desert warfare ever since.</description>

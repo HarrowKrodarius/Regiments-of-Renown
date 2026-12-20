@@ -3,7 +3,7 @@
 	<ThingDef ParentName="GW_HOI_BackpackBase">
 		<defName>GW_HOI_ROR_Elysian_Jetpack</defName>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_AstraMilitarum_Backpacks</li>
+			<li>GW_Apparel_AstraMilitarum_Elysian</li>
 		</thingCategories>
 		<label>Elysian jetpack</label>
         <description>A modified grav-chute specifically tailored for the Elysian Drop Troops of the Astra Militarum. Normally, grav-chutes are only meant to slow a user’s fall onto the battlefield, but this design has been improved to allow for a burst of ascension before descent, like a jump-pack. \n\nThe airborne insertions once favored by the Elysians are a very rare occurrence in modern times. This jetpack is something of a compromise - allowing the Elysians to jump straight into the fray and unleash hell upon the enemy, just as they did before.</description>

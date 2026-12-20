@@ -19,7 +19,7 @@
             <li>Leathery</li>
         </stuffCategories>
         <thingCategories Inherit="False">
-            <li>GW_Apparel_AstraMilitarum_Armour</li>
+            <li>GW_Apparel_AstraMilitarum_Tanith</li>
         </thingCategories>
         <statBases>
             <MaxHitPoints>190</MaxHitPoints>
@@ -70,7 +70,7 @@
             <li>Leathery</li>
         </stuffCategories>
         <thingCategories Inherit="False">
-            <li>GW_Apparel_AstraMilitarum_Other</li>
+            <li>GW_Apparel_AstraMilitarum_Tanith</li>
         </thingCategories>
         <statBases>
             <MaxHitPoints>150</MaxHitPoints>

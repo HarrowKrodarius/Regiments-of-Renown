@@ -16,7 +16,7 @@
             <li>Fabric</li>
         </stuffCategories>
         <thingCategories Inherit="False">
-            <li>GW_Apparel_AstraMilitarum_Armour</li>
+            <li>GW_Apparel_AstraMilitarum_Catachan</li>
         </thingCategories>
         <statBases>
             <MaxHitPoints>200</MaxHitPoints>

@@ -5,7 +5,7 @@
     <ThingDef ParentName="GW_HOI_OnSkinBase">
         <defName>GW_HOI_ROR_VostoyanFirstborn_Uniform</defName>
         <thingCategories Inherit="False">
-            <li>GW_Apparel_AstraMilitarum_Other</li>
+            <li>GW_Apparel_AstraMilitarum_Vostroyan</li>
         </thingCategories>
        <label>vostroyan firstborn uniform</label>
 	<description>An ornate uniform of the Vostroyan Firstborn. Like their weapons, Vostroyan uniforms are generally passed down from father to son - in essence, Vostroyan Guardsmen are almost entirely equipped with regimental relics. \n\nMuch trouble has been had with recruitment, as taking in outside blood is particularly anathema to the Firstborn.</description>

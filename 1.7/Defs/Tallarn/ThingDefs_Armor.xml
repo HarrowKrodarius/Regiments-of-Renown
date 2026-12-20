@@ -4,7 +4,7 @@
 	<ThingDef ParentName="GW_HOI_ArmorBase">
 		<defName>GW_HOI_ROR_TDR_DesertGear</defName>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_AstraMilitarum_Other</li>
+			<li>GW_Apparel_AstraMilitarum_Tallarn</li>
 		</thingCategories>
 		<label>Tallarn Desert Gear</label>
 		<description>A lightweight battle rig typically worn by soldiers of the Tallarn Desert Raiders. It combines a lightweight version of Flak Armor with a carrier rig for extra storage. \n\nThe soldiers of Tallarn are well-known in the Imperium for their hit-and-run tactics, delivering death by a thousand cuts. They particularly specialize in their use of Sentinel light combat walkers, using them to quickly strike and withdraw before the enemy could respond.</description>

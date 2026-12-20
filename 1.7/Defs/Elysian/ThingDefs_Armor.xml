@@ -5,7 +5,7 @@
     <ThingDef ParentName="GW_HOI_ArmorBase">
         <defName>GW_HOI_ROR_Elysian_Armor</defName>
         <thingCategories Inherit="False">
-            <li>GW_Apparel_AstraMilitarum_Armour</li>
+            <li>GW_Apparel_AstraMilitarum_Elysian</li>
         </thingCategories>
         <label>Elysian flak armor</label>
         <description>Flak armor designed for the Elysian Drop Troops. As well as protecting against lasbolts and solid projectiles just as well as standard armor, it can also protect better against blunt impacts, both from the ground and from enemy melee weapons. \n\nElysia is a Civilised World - pleasant in environmental conditions, but surrounded by wilderness space infested with Orks, pirates, and Ork pirates. As such, the Elysians are a strong people, producing excellent Guardsmen.</description>

@@ -5,7 +5,7 @@
 	<ThingDef ParentName="GW_HOI_Hat_CapBase">
 		<defName>GW_HOI_ROR_CatachanBandana</defName>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_AstraMilitarum_Headgear</li>
+			<li>GW_Apparel_AstraMilitarum_Catachan</li>
 		</thingCategories>
 		<label>catachan bandana</label>
 		<description>A red bandana, worn by some Catachan Jungle Fighters. In humid jungle, these help to keep the sweat out of one’s eyes. \n\nThe jungles of 2nd Millennium Terra pale in comparison to some of the green hells the galaxy can produce. However, the Catachan Jungle Fighters thrive in such an environment, where other Guard regiments would be torn to pieces before ever laying eyes upon the enemy.</description>
@@ -50,7 +50,7 @@
 	<ThingDef ParentName="GW_HOI_Hat_CapBase">
 		<defName>GW_HOI_ROR_CatachanBandanaFull</defName>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_AstraMilitarum_Headgear</li>
+			<li>GW_Apparel_AstraMilitarum_Catachan</li>
 		</thingCategories>
 		<label>catachan bandana (full wrap)</label>
 		<description>A red bandana, worn by some Catachan Jungle Fighters. In humid jungle, these help to keep the sweat out of one’s eyes. \n\nThe jungles of 2nd Millennium Terra pale in comparison to some of the green hells the galaxy can produce. However, the Catachan Jungle Fighters thrive in such an environment, where other Guard regiments would be torn to pieces before ever laying eyes upon the enemy.</description>

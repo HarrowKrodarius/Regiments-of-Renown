@@ -5,7 +5,7 @@
 	<ThingDef ParentName="GW_HOI_HatBase">
 		<defName>GW_AM_VostoyanFirstbornHeadgear</defName>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_AstraMilitarum_Headgear</li>
+			<li>GW_Apparel_AstraMilitarum_Vostroyan</li>
 		</thingCategories>
 		<label>vostroyan firstborn headgear</label>
 		<description>A tall, bearskin (the style, not necessarily the actual material) hat worn by Guardsmen of the Vostroyan Firstborn. \n\nThe story goes that the planet of Vostroya failed to provide troops to the Imperium during the Horus Heresy, so the people of the planet have atoned ever since by sending their firstborn sons (and, recently, daughters) to the Imperial Guard without exception - hence the regiment’s name.</description>

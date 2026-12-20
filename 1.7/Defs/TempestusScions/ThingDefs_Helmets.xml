@@ -5,7 +5,7 @@
     <ThingDef ParentName="GW_HOI_HelmetBase">
         <defName>GW_HOI_ROR_TempestusScion_Helmet</defName>
         <thingCategories Inherit="False">
-            <li>GW_Apparel_AstraMilitarum_Headgear</li>
+            <li>GW_Apparel_AstraMilitarum_TempestusScions</li>
         </thingCategories>
         <label>Tempestus Scion helmet</label>
         <description>A Carapace Armor helmet worn by the Tempestus Scions. Just like the armor they wear, their helmets are more protective than their Guard equivalents. \n\nThe rivalry between the Tempestus Scions and the regular Astra Militarum is well-known, and continues even on this distant rimworld. The Guardsmen deride the Scions as “glory boys”, snapping up all of the best equipment and taking the glory for themselves as the regulars die in the mud. The Storm Troopers regard the regulars as lesser warriors - while most Guardsmen sign up at around 16 years of age, most of the Scions have trained from infancy under maximum pressure, and endure hardships to match.</description>

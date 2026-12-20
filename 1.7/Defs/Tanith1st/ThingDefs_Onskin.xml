@@ -20,7 +20,7 @@
             <li>Leathery</li>
         </stuffCategories>
         <thingCategories Inherit="False">
-            <li>GW_Apparel_AstraMilitarum_Other</li>
+            <li>GW_Apparel_AstraMilitarum_Tanith</li>
         </thingCategories>
         <statBases>
             <MaxHitPoints>220</MaxHitPoints>
