@@ -45,8 +45,6 @@
 			<bodyPartGroups>
 				<li>Arms</li>
 				<li>Legs</li>
-				<li MayRequire="ceteam.combatextended">Hands</li>
-				<li MayRequire="ceteam.combatextended">Feet</li>
 			</bodyPartGroups>
             <wornGraphicPath>TempestusScions/Apparel/Middle/CarapaceArmor</wornGraphicPath>
             <tags>
@@ -55,23 +53,5 @@
                 <li>40kTempestusScionArmor</li>
             </tags>
         </apparel>
-	    <modExtensions>
-            <li Class="CombatExtended.PartialArmorExt" MayRequire="ceteam.combatextended">
-                <stats>		  				  
-                    <li>
-                        <ArmorRating_Sharp>0.7</ArmorRating_Sharp>
-                        <parts>
-                            <li>Hand</li>
-                        </parts>
-                    </li>
-                    <li>
-                        <ArmorRating_Blunt>0.7</ArmorRating_Blunt>
-                        <parts>
-                            <li>Hand</li>
-                        </parts>
-                    </li>
-                </stats>
-            </li>
-	    </modExtensions>
     </ThingDef>  
 </Defs>
