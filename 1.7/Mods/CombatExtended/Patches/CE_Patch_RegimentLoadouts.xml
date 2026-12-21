@@ -6,8 +6,10 @@
 	GW_HOI_RangedTier1/2/3 (3 to 5 spare magazines), but under Combat Extended their uniform and lasgun
 	fill the 20 bulk a pawn carries on its own, so most spawned without spare ammo (GW-057 probe,
 	2026-12-21: Valhallan without, Catachan with). Each ranged pawn kind of the Vostoyan Firstborn,
-	Steel Legion, Mordian, Valhallan, Tempestus Scion and Tallarn regiments now also wears Hammer's small
-	backpack (+15 CarryBulk under CE). Catachans are left as they are: they already carry spare ammo.
+	Steel Legion, Mordian, Valhallan, Tempestus Scion, Tallarn and Catachan regiments, and the Valhallan
+	lieutenant, Tempestus Scion officer and Tallarn officer, now also wear Hammer's small backpack
+	(+15 CarryBulk under CE). Catachans and officers were added after the re-test (2026-12-21):
+	whether they had room depended on the weapon they drew.
 
 	Loaded only with Combat Extended active (loadFolders: IfModActive CETeam.CombatExtended), so pawns
 	without Combat Extended are unchanged. Each addition is skipped when the backpack is already
@@ -189,6 +191,66 @@
 		<xpath>Defs/PawnKindDef[defName="GW_AM_TallarnDesertRaiders_RangedTier3"]/apparelRequired/li[text()="GW_HOI_SmallBackpack"]</xpath>
 		<nomatch Class="PatchOperationAdd">
 			<xpath>Defs/PawnKindDef[defName="GW_AM_TallarnDesertRaiders_RangedTier3"]/apparelRequired</xpath>
+			<value>
+				<li>GW_HOI_SmallBackpack</li>
+			</value>
+		</nomatch>
+	</Operation>
+
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/PawnKindDef[defName="GW_HOI_ROR_Catachan_RangedTier1"]/apparelRequired/li[text()="GW_HOI_SmallBackpack"]</xpath>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/PawnKindDef[defName="GW_HOI_ROR_Catachan_RangedTier1"]/apparelRequired</xpath>
+			<value>
+				<li>GW_HOI_SmallBackpack</li>
+			</value>
+		</nomatch>
+	</Operation>
+
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/PawnKindDef[defName="GW_HOI_ROR_Catachan_RangedTier2"]/apparelRequired/li[text()="GW_HOI_SmallBackpack"]</xpath>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/PawnKindDef[defName="GW_HOI_ROR_Catachan_RangedTier2"]/apparelRequired</xpath>
+			<value>
+				<li>GW_HOI_SmallBackpack</li>
+			</value>
+		</nomatch>
+	</Operation>
+
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/PawnKindDef[defName="GW_HOI_ROR_Catachan_RangedTier3"]/apparelRequired/li[text()="GW_HOI_SmallBackpack"]</xpath>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/PawnKindDef[defName="GW_HOI_ROR_Catachan_RangedTier3"]/apparelRequired</xpath>
+			<value>
+				<li>GW_HOI_SmallBackpack</li>
+			</value>
+		</nomatch>
+	</Operation>
+
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/PawnKindDef[defName="GW_AM_Valhallan_Lieutenant"]/apparelRequired/li[text()="GW_HOI_SmallBackpack"]</xpath>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/PawnKindDef[defName="GW_AM_Valhallan_Lieutenant"]/apparelRequired</xpath>
+			<value>
+				<li>GW_HOI_SmallBackpack</li>
+			</value>
+		</nomatch>
+	</Operation>
+
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/PawnKindDef[defName="GW_AM_TempestusScion_Officer"]/apparelRequired/li[text()="GW_HOI_SmallBackpack"]</xpath>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/PawnKindDef[defName="GW_AM_TempestusScion_Officer"]/apparelRequired</xpath>
+			<value>
+				<li>GW_HOI_SmallBackpack</li>
+			</value>
+		</nomatch>
+	</Operation>
+
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/PawnKindDef[defName="GW_AM_TallarnDesertRaiders_Officer"]/apparelRequired/li[text()="GW_HOI_SmallBackpack"]</xpath>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/PawnKindDef[defName="GW_AM_TallarnDesertRaiders_Officer"]/apparelRequired</xpath>
 			<value>
 				<li>GW_HOI_SmallBackpack</li>
 			</value>
