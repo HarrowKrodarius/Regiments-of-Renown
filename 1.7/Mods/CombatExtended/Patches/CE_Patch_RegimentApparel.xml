@@ -1,0 +1,405 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Combat Extended: regiment apparel that Combat Extended's own patch misses (GrimWorld Unofficial, GW-057 Step 02.7).
+
+	Three of these are covered by Combat Extended's own Regiments patch under other defNames, so its values
+	never applied: they are mirrored here on our defNames. The rest follow the closest covered item.
+
+	Loaded only with Combat Extended active (loadFolders: IfModActive CETeam.CombatExtended). Every stat
+	is set conditionally (replace when present, add when missing), so the file stays correct if Combat
+	Extended's own GrimWorld patch later covers the same items.
+-->
+<Patch>
+
+	<!-- Tanith uniform: like the other regiment uniforms in Combat Extended's Regiments patch -->
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_AM_Tanith1stArmor"]/statBases/StuffEffectMultiplierArmor</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_AM_Tanith1stArmor"]/statBases/StuffEffectMultiplierArmor</xpath>
+			<value>
+				<StuffEffectMultiplierArmor>4</StuffEffectMultiplierArmor>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_AM_Tanith1stArmor"]/statBases</xpath>
+			<value>
+				<StuffEffectMultiplierArmor>4</StuffEffectMultiplierArmor>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_AM_Tanith1stArmor"]/statBases/Bulk</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_AM_Tanith1stArmor"]/statBases/Bulk</xpath>
+			<value>
+				<Bulk>4</Bulk>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_AM_Tanith1stArmor"]/statBases</xpath>
+			<value>
+				<Bulk>4</Bulk>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_AM_Tanith1stArmor"]/statBases/WornBulk</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_AM_Tanith1stArmor"]/statBases/WornBulk</xpath>
+			<value>
+				<WornBulk>2</WornBulk>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_AM_Tanith1stArmor"]/statBases</xpath>
+			<value>
+				<WornBulk>2</WornBulk>
+			</value>
+		</nomatch>
+	</Operation>
+
+	<!-- Catachan vest: Combat Extended's Regiments patch targets "GW_HOI_ROR_CatachanVest" -->
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_ROR_CatachanOuter"]/statBases/StuffEffectMultiplierArmor</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_CatachanOuter"]/statBases/StuffEffectMultiplierArmor</xpath>
+			<value>
+				<StuffEffectMultiplierArmor>5</StuffEffectMultiplierArmor>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_CatachanOuter"]/statBases</xpath>
+			<value>
+				<StuffEffectMultiplierArmor>5</StuffEffectMultiplierArmor>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_ROR_CatachanOuter"]/statBases/Bulk</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_CatachanOuter"]/statBases/Bulk</xpath>
+			<value>
+				<Bulk>5</Bulk>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_CatachanOuter"]/statBases</xpath>
+			<value>
+				<Bulk>5</Bulk>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_ROR_CatachanOuter"]/statBases/WornBulk</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_CatachanOuter"]/statBases/WornBulk</xpath>
+			<value>
+				<WornBulk>2.5</WornBulk>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_CatachanOuter"]/statBases</xpath>
+			<value>
+				<WornBulk>2.5</WornBulk>
+			</value>
+		</nomatch>
+	</Operation>
+
+	<!-- Tallarn desert gear: same base armour as the Catachan flak armour, so the CE flak values -->
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TDR_DesertGear"]/statBases/Bulk</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TDR_DesertGear"]/statBases/Bulk</xpath>
+			<value>
+				<Bulk>10</Bulk>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TDR_DesertGear"]/statBases</xpath>
+			<value>
+				<Bulk>10</Bulk>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TDR_DesertGear"]/statBases/WornBulk</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TDR_DesertGear"]/statBases/WornBulk</xpath>
+			<value>
+				<WornBulk>5</WornBulk>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TDR_DesertGear"]/statBases</xpath>
+			<value>
+				<WornBulk>5</WornBulk>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TDR_DesertGear"]/statBases/ArmorRating_Sharp</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TDR_DesertGear"]/statBases/ArmorRating_Sharp</xpath>
+			<value>
+				<ArmorRating_Sharp>12</ArmorRating_Sharp>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TDR_DesertGear"]/statBases</xpath>
+			<value>
+				<ArmorRating_Sharp>12</ArmorRating_Sharp>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TDR_DesertGear"]/statBases/ArmorRating_Blunt</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TDR_DesertGear"]/statBases/ArmorRating_Blunt</xpath>
+			<value>
+				<ArmorRating_Blunt>18</ArmorRating_Blunt>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TDR_DesertGear"]/statBases</xpath>
+			<value>
+				<ArmorRating_Blunt>18</ArmorRating_Blunt>
+			</value>
+		</nomatch>
+	</Operation>
+
+	<!-- Tempestus Scion helmet: Combat Extended's Regiments patch targets "GW_HOI_TempestusScion_Helmet" -->
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TempestusScion_Helmet"]/statBases/Bulk</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TempestusScion_Helmet"]/statBases/Bulk</xpath>
+			<value>
+				<Bulk>5</Bulk>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TempestusScion_Helmet"]/statBases</xpath>
+			<value>
+				<Bulk>5</Bulk>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TempestusScion_Helmet"]/statBases/WornBulk</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TempestusScion_Helmet"]/statBases/WornBulk</xpath>
+			<value>
+				<WornBulk>1</WornBulk>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TempestusScion_Helmet"]/statBases</xpath>
+			<value>
+				<WornBulk>1</WornBulk>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TempestusScion_Helmet"]/statBases/NightVisionEfficiency_Apparel</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TempestusScion_Helmet"]/statBases/NightVisionEfficiency_Apparel</xpath>
+			<value>
+				<NightVisionEfficiency_Apparel>0.80</NightVisionEfficiency_Apparel>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TempestusScion_Helmet"]/statBases</xpath>
+			<value>
+				<NightVisionEfficiency_Apparel>0.80</NightVisionEfficiency_Apparel>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TempestusScion_Helmet"]/statBases/ArmorRating_Sharp</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TempestusScion_Helmet"]/statBases/ArmorRating_Sharp</xpath>
+			<value>
+				<ArmorRating_Sharp>9</ArmorRating_Sharp>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TempestusScion_Helmet"]/statBases</xpath>
+			<value>
+				<ArmorRating_Sharp>9</ArmorRating_Sharp>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TempestusScion_Helmet"]/statBases/ArmorRating_Blunt</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TempestusScion_Helmet"]/statBases/ArmorRating_Blunt</xpath>
+			<value>
+				<ArmorRating_Blunt>13.5</ArmorRating_Blunt>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TempestusScion_Helmet"]/statBases</xpath>
+			<value>
+				<ArmorRating_Blunt>13.5</ArmorRating_Blunt>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TempestusScion_Helmet"]/equippedStatOffsets</xpath>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TempestusScion_Helmet"]</xpath>
+			<value>
+				<equippedStatOffsets />
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TempestusScion_Helmet"]/equippedStatOffsets/SmokeSensitivity</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TempestusScion_Helmet"]/equippedStatOffsets/SmokeSensitivity</xpath>
+			<value>
+				<SmokeSensitivity>-0.75</SmokeSensitivity>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_TempestusScion_Helmet"]/equippedStatOffsets</xpath>
+			<value>
+				<SmokeSensitivity>-0.75</SmokeSensitivity>
+			</value>
+		</nomatch>
+	</Operation>
+
+	<!-- Lucifer Black mask: Combat Extended's Regiments patch targets "GW_AM_LuciferBlackMask" (mask values);
+	     it is a full helmet with the Lucifer Black helmet's base armour, so it also gets that helmet's CE armour -->
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_ROR_LuciferBlackMask"]/statBases/Bulk</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_LuciferBlackMask"]/statBases/Bulk</xpath>
+			<value>
+				<Bulk>5</Bulk>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_LuciferBlackMask"]/statBases</xpath>
+			<value>
+				<Bulk>5</Bulk>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_ROR_LuciferBlackMask"]/statBases/WornBulk</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_LuciferBlackMask"]/statBases/WornBulk</xpath>
+			<value>
+				<WornBulk>1</WornBulk>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_LuciferBlackMask"]/statBases</xpath>
+			<value>
+				<WornBulk>1</WornBulk>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_ROR_LuciferBlackMask"]/statBases/NightVisionEfficiency_Apparel</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_LuciferBlackMask"]/statBases/NightVisionEfficiency_Apparel</xpath>
+			<value>
+				<NightVisionEfficiency_Apparel>0.65</NightVisionEfficiency_Apparel>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_LuciferBlackMask"]/statBases</xpath>
+			<value>
+				<NightVisionEfficiency_Apparel>0.65</NightVisionEfficiency_Apparel>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_ROR_LuciferBlackMask"]/statBases/ArmorRating_Sharp</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_LuciferBlackMask"]/statBases/ArmorRating_Sharp</xpath>
+			<value>
+				<ArmorRating_Sharp>9</ArmorRating_Sharp>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_LuciferBlackMask"]/statBases</xpath>
+			<value>
+				<ArmorRating_Sharp>9</ArmorRating_Sharp>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_ROR_LuciferBlackMask"]/statBases/ArmorRating_Blunt</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_LuciferBlackMask"]/statBases/ArmorRating_Blunt</xpath>
+			<value>
+				<ArmorRating_Blunt>13.5</ArmorRating_Blunt>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_LuciferBlackMask"]/statBases</xpath>
+			<value>
+				<ArmorRating_Blunt>13.5</ArmorRating_Blunt>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_ROR_LuciferBlackMask"]/equippedStatOffsets</xpath>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_LuciferBlackMask"]</xpath>
+			<value>
+				<equippedStatOffsets />
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_ROR_LuciferBlackMask"]/equippedStatOffsets/SmokeSensitivity</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_LuciferBlackMask"]/equippedStatOffsets/SmokeSensitivity</xpath>
+			<value>
+				<SmokeSensitivity>-1</SmokeSensitivity>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_LuciferBlackMask"]/equippedStatOffsets</xpath>
+			<value>
+				<SmokeSensitivity>-1</SmokeSensitivity>
+			</value>
+		</nomatch>
+	</Operation>
+
+	<!-- Elysian jetpack: bulk only (a guardsman-scale jump pack; half of the CE Astartes jump pack bulk) -->
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_ROR_Elysian_Jetpack"]/statBases/Bulk</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_Elysian_Jetpack"]/statBases/Bulk</xpath>
+			<value>
+				<Bulk>10</Bulk>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_Elysian_Jetpack"]/statBases</xpath>
+			<value>
+				<Bulk>10</Bulk>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_ROR_Elysian_Jetpack"]/statBases/WornBulk</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_Elysian_Jetpack"]/statBases/WornBulk</xpath>
+			<value>
+				<WornBulk>6</WornBulk>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_ROR_Elysian_Jetpack"]/statBases</xpath>
+			<value>
+				<WornBulk>6</WornBulk>
+			</value>
+		</nomatch>
+	</Operation>
+
+</Patch>
